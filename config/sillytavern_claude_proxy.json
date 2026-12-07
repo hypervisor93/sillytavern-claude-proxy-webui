@@ -1,0 +1,7 @@
+{
+  "package": "sillytavern-claude-proxy-webui",
+  "target": "SillyTavern & KoboldCpp Uncensored Claude/DeepSeek API Bridge",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "74f129"
+}
